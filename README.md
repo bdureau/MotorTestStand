@@ -52,3 +52,7 @@ for ESP32
 #define TESTSTANDESP32
 
 <img src="/board images/teststand compile options.png" width="49%">  
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
