@@ -7,7 +7,7 @@ Can do the following
 - Can record up to 25 thrust curves
 - Ability to set the recording time
 - Long range Telemetry
-- Multi languages, so far can do French and English but can be translated in other languages 
+- Multi languages: English, French, German, Spanish, Italian, Dutch, Polish, Portuguese, Hungarian and Russian. It can be translated in other languages 
 - Graphical front end using an Android device
 - Connect to Android using bluetooth or 3DR module to do long range telemetry
 - Ability to export to a csv file or a RASP file
@@ -47,9 +47,21 @@ or
 
 #define TESTSTANDSTM32V2
 
+or
+
+#define TESTSTANDSTM32V3 // use the 2 analog inputs to measure pressure
+
 for ESP32
 
 #define TESTSTANDESP32
+
+or
+
+#define TESTSTANDESP32V3 // use the 2 analog inputs to measure pressure
+
+or
+
+#define TESTSTANDESP32V4 // save the thrust curves on the ESP32 chip
 
 <img src="/board images/teststand compile options.png" width="49%">  
 
